@@ -9,7 +9,7 @@ positions:
 
 
 email: "yc724@cam.ac.uk"
-cv_link: /assets/pdf/Yutong_Chen_CV(2).pdf
+cv_link: /assets/pdf/Yutong_Chen_CV_1209.pdf
 gscholar: https://scholar.google.com/citations?hl=en&user=xzz_MMgAAAAJ  # This is an example, replace it with your own Google Scholar ID
 github: Hiverwin
 #twitter: your_twitter_id  # Do not include the '@' symbol
@@ -22,7 +22,7 @@ orcid: 0009-0002-2140-7806
 short_bio_text_justify: false
 short_bio: >-
   <p>
-    Hi! Nice to meet you 👋🏻 ! I am Yutong Chen, a mathematics student who cares deeply about clarity and logic. I am currently studying in the University of Cambridge, majoring in Scientific Computing. My research interests lies in 3d reconstruction (mostly representation) and world modeling. I am looking for chance of PhD in the following 2027 or 2028!
+    Hi! Nice to meet you 👋🏻 ! I am Yutong Chen, a mathematics student who cares deeply about clarity and logic. I am currently studying in the University of Cambridge, majoring in Scientific Computing. My research interests lie in representation learning and world modeling. 
   </p>
 #  <p>
 #    My personality traits are shaped by my experiences. Looking back, from 2022 to 2026, more things have changed me than I can easily name. Along the way, I have learned to value thoughtfulness, trust, and humanity, trying to become a better person.
@@ -32,13 +32,13 @@ short_bio: >-
     
 portrait_url: /assets/images/photos/self-image.jpg
 portrait_caption: >-
-  Photo shot in classroom in my last day of Undergraduate Study.
+  Photo shot in a classroom on my last day of Undergraduate Study.
 
 education:
 - name: University of Cambridge
   logo: /assets/images/badges/Cambridge.png
   position: >- 
-   Mphil in Scientific Computing
+   MPhil in Scientific Computing
   date: Oct. 2026 - present
   
 #  name: University of Birmingham 
@@ -71,9 +71,9 @@ awards:
   date: 12/2024
 - name: Jinan University First Class Scholarship (Top 3%) 
   date: 12/2024
-- name: First-Prize in SPSSPRO National University Students’ Data Analysis Competition (Top 5%) 
+- name: First Prize in SPSSPRO National University Students’ Data Analysis Competition (Top 5%) 
   date: 08/2024
-- name: Provincial Third-Prize in China Undergraduate Mathematical Contest in Modeling 
+- name: Provincial Third Prize in China Undergraduate Mathematical Contest in Modeling 
   date: 01/2024
 - name: Bronze Prize in “Internet+” Innovation and Entrepreneurship Competition 
   date: 07/2023
